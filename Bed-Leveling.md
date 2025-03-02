@@ -7,6 +7,7 @@ If you've completed your automated bed leveling procedure, then you've got a col
 ## What automated bed leveling does?
 
 Your printer has CRTouch bed leveling sensor that can measure the distances between print head and bed surface. The more points we take measurements at, the more precise bed heights map we can build. All the height differences are compensated in firmware during the first several layers (called fade height) of the printed model, squishing layers at some places and increasing them in others:
+
 ![Exaggerated view of uneven bed level being compensated by firmware within fade height](https://github.com/user-attachments/assets/d0be65b8-ceb2-4b10-a816-bf1863b778f2)
 
 This means that height differences of 1-2 layers between distant points is pretty much ok. This also means that if you need exactly flat bottom plane for engineering needs you better lower the values discrepancies to minimum.
@@ -14,6 +15,7 @@ This means that height differences of 1-2 layers between distant points is prett
 ## Perfect bed level
 
 Here's an example of perfect bed level: all green, distance between lowest and highest points is 0.08mm
+
 ![Example of perfect bed leveling](https://github.com/user-attachments/assets/33cba80f-9197-41db-820b-2526ce9e41df)
 
 
@@ -22,11 +24,13 @@ It's nice to have it, but for most is usually not required.
 ## Good bed level
 
 Here is an example of bed levels being good enough for most people: all green, but distance between highest and lowest points is 0.46mm
+
 ![Example of good bed leveling](https://github.com/user-attachments/assets/ef160b7f-610e-4210-b760-f58aa5f991bf)
 
 ## Good enough bed level
 
 Following examples are good enough: it's mostly green and one or two blue values: distance between highest and lowest points is less than 1mm
+
 ![Example of good enough bed leveling](https://github.com/user-attachments/assets/92c44e28-dd78-4014-8921-b89b89803a68)
 
 One might want to adjust something to make it better, but arguably this might also work.
