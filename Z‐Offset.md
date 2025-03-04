@@ -1,4 +1,4 @@
-# Z-Offset meaning and calibration
+## Z-Offset meaning and calibration
 
 Z-offset stands for the vertical distance between the triggering point of bed leveling sensor and the actual nozzle tip. It's obvious that when extended the CRTouch sensor tip is below the nozzle (otherwise the nozzle would collide with print bed first). Z-Offset defines how much the nozzle needs to move down to meet the point where bed leveling sensor was triggered.
 
@@ -12,7 +12,7 @@ Every machine is different and there are slight differences in hotend assembly w
 
 ## Calibrating Z-Offset
 
-Your bed leveling might be spot on, but if your Z-Offset is wrong you'll be printing either too high, resulting in filament not sticking to the bed, or too low, resulting in filament being too squished into the bed surface and thus being dragged by the nozzle and being scraped off the bed surface.
+Your [bed leveling might be spot on](Bed-Leveling), but if your Z-Offset is wrong you'll be printing either too high, resulting in filament not sticking to the bed, or too low, resulting in filament being too squished into the bed surface and thus being dragged by the nozzle and being scraped off the bed surface.
 
 The auto level function will try to determine this, which relies on the tension sensor under the front left bed corner to estimate the triggering point of when the nozzle touches the bed. This isn't very reliable way to measure it, thus **automatic Z-Offset is usually not very good**.
 
