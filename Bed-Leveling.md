@@ -1,5 +1,3 @@
-# Automated bed leveling results
-
 If you've completed your automated bed leveling procedure, then you've got a colored grid of numeric values. Are they any good?
 
 **TL;DR: All green means good. A couple of blue squares is good enough.**
@@ -17,7 +15,6 @@ This means that height differences of 1-2 layers between distant points is prett
 Here's an example of perfect bed level: all green, distance between lowest and highest points is 0.08mm
 
 ![Example of perfect bed leveling](https://github.com/user-attachments/assets/33cba80f-9197-41db-820b-2526ce9e41df)
-
 
 It's nice to have it, but for most is usually not required.
 
@@ -37,13 +34,12 @@ One might want to adjust something to make it better, but arguably this might al
 
 ## Bad bed level
 
-Anything that shows multiple blue values and height deltas more than 1mm might require adjusting
+Anything that shows multiple blue values and height deltas more than 1mm might [require adjusting](Fixing-Bed-Skew)
 
 ![Example of worse bed leveling](https://github.com/user-attachments/assets/532842af-9d02-4d85-bd0a-8e74660bdc73)
 
-
 ## Horrible bed level
 
-And example of horrible bed level — some values are right in red zone, skipping the yellow. This needs adjusting badly.
+And example of horrible bed level — some values are right in red zone, skipping the yellow. This [needs adjusting](Fixing-Bed-Skew) badly.
 
 ![Example of bed level atrocity](https://github.com/user-attachments/assets/15d5c6f9-0841-487b-b8bd-450d9f3d939d)
