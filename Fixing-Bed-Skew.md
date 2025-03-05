@@ -1,5 +1,7 @@
 While [bed leveling](Bed-Leveling) procedure can build a height map of your steel plate and compensate for it's unevenness, the whole bed assembly or your ZX-gantry might be skewed, which will show as gradient of values on a height map.
 
+![Exaggerated image of XZ-gantry skew](https://github.com/user-attachments/assets/8a10965a-c8ad-4b95-a1dd-a4d953f39245)
+
 Sometimes the skew might be so huge that measured height map of your bed will exceed reasonable values and the bed leveling will fail completely, leaving you with a printer in a broken state.
 
 ## Fix X-axis skew
