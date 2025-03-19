@@ -4,6 +4,9 @@ This firmware has increased **Max Acceleration** which makes printer work louder
 
 Any movement starts at 0 speed and then accelerates to reach target speed. Although that speedup may seem instantaneous, it's in fact not. Changing the acceleration of your printer movements affects how quick the printer can reach the target speed and how soon it has to decelerate in order to go from full speed to 0.
 
+![Graphs showing connection between Distance vs Velocity vs Acceleration](https://github.com/user-attachments/assets/66aab7ab-d65a-4dd9-9cfe-0b6a36f10485)
+
+
 Low acceleration makes movements more smooth and less abrupt, but it also means that printer will only reach the maximum speeds on long straight moves (e.g. travel moves or while printing decent sized boxes). Higher acceleration allows reaching the target max speed on shorter paths, but will inevitably introduce printing artifacts, such as ringing and uneven extrusion (especially on sharp turns). Some of these issues can be mitigated with Input Shaping and Linear advance.
 
 ## Max Acceleration
