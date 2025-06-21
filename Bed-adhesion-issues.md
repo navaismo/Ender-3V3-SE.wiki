@@ -16,8 +16,16 @@ Human skin is always covered with dirt, sweat and grease, especially on fingerti
 
 **Solution: wash the bed with dish soap (or regular soap without skin softening oils) in warm water, wash your hands, put the dry bed sheet onto bed gantry _without touching the surface with fingers_.**
 
-## Parts are knocked off midprint
+## Self crossing infill type
 
-Loose adhesion might work to some extent, but once it's time to print rectilinear infill which crosses itself on the same layer, it bumps into those lines and might knock off the printed part (especially so with bad adhesion).
+Loose adhesion _might work_ to some extent, but once it's time to print rectilinear infill which crosses itself on the same layer, it bumps into those already lines and might knock off the printed part (especially so with bad adhesion). Not only that, but it also wears the nozzle tip quicker with those types of infills.
 
-Solution: prefer different infill types (lightning, gyroid, cubic subdivision, etc.)
+**Solution: prefer different infill types (lightning, gyroid, cubic subdivision, etc.)**
+
+## Worn out bed surface
+
+Stock bed sheet is known to be of quite poor quality and should be considered a disposable, since it very easily delaminates and gets scratches.
+
+Soltuion: for better grip and stable results it's generally advised to upgrade to textured golden PEI bed sheet. Other textured bed options with holographic effects are good for adding that extra bling to the bottom surface, but are less durable than textured PEI and catch scratches.
+
+![Textured golden PEI bed sheet for Ender-3 V3 SE](https://github.com/user-attachments/assets/fa70f2dc-3616-49b3-8270-16a3ce89f0d7)
