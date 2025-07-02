@@ -2,12 +2,30 @@ Apart from the [bed adhesion issues](https://github.com/navaismo/Ender-3V3-SE/wi
 
 # Print failures
 
+## Layer shift
+
+![print_fail_layer_shift](https://github.com/user-attachments/assets/1e7fdaf0-7b81-4110-8d66-932354de3648)
+
+Although rare with this printer, it still may happen. The model seem like it was sliced at some point, above which all the layers seem to be shifted by one or multiple axis.
+
+_The reasons:_
+ _- motor currents set incorrectly_
+ _- excessive acceleration and/or feedrates_
+ _- motors overheat_
+ _- loose/over-tightened belts_
+
+Solutions:
+ - This firmware has motor currents set as in stock, no need to change anything unless you have compiled your own version of this firmware
+ - This firmware default acceleration and feedrates unlocked, but by default these settings are safe to use; if unsure, reset to default factory settings
+ - This printer should not overheat it's motors, unless printing in insulated enclosure, in which case it is advised to add heatsinks to motors
+ - [Tune your belts tension](https://belt.connect.prusa3d.com/)
+
 ## Failed support structure
 
 Sometimes support structures get knocked off or delaminate from the print bed.
 
 _The reason:_
-_ - support structure is too sparse and had little sideways connections_
+ _- support structure is too sparse and had little sideways connections_
  _- support structure had too small bed contact area_
  _- bed surface might have been dirty under support structure_
 
@@ -18,6 +36,8 @@ _ - support structure is too sparse and had little sideways connections_
  - **set minimum support structure width (for tree-like supports)**
 
 ## Big blob of death
+
+![print_fail_blob_of_death](https://github.com/user-attachments/assets/73bda711-00d1-4635-b8de-5afc1fb7da52)
 
 You decided to leave your printer for an hour or two and returned to IT. The huge blob of molten filament bulging from the hotend. It looks horrible and it is not very easy to fix.
 
