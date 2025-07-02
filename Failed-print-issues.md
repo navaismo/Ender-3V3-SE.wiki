@@ -2,6 +2,24 @@ Apart from the [bed adhesion issues](https://github.com/navaismo/Ender-3V3-SE/wi
 
 # Print failures
 
+## Print moves printhead, but model stopped printing
+
+![print_fail_stop_midprint](https://github.com/user-attachments/assets/beec21f6-5d7a-4d89-be10-a5bdc74581ae)
+
+Your printer started off with good print and you left it to print, but returned to incomplete model, while printer reports successful print or even still attempts to print something with "invisible filament".
+
+_The Reason:_
+ - _nozzle clog_
+ - _hotend clog / heat creep_
+ - _no filament left_
+ - _tangled filament_
+
+**Solution:**
+ - **cleanup the nozzle with precision needle for nozzle cleaning; print a simple [filament filter](https://www.printables.com/search/models?q=filament+filter) and thread your filament through it, from now on**
+ - **check the tiny 25x25 fan that cools the hotend heatsink; if printing in enclosure or the fan slowly fails, the heat creeps up into the cold part of hotend and solidifies there, leading to clog**
+ - **check that you have enough filament before starting the print; add filament runout sensor to trigger print pause when filament runs out**
+ - **check the filament at the spool — when handled improperly it tends to make knots later during the print, which prevents filament feeding; print a [filament clip](https://www.printables.com/search/models?q=filament+clip) and always keep the free filament end tightly and securely attached to spool**
+
 ## Layer shift
 
 ![print_fail_layer_shift](https://github.com/user-attachments/assets/1e7fdaf0-7b81-4110-8d66-932354de3648)
