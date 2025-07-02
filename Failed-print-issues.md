@@ -40,6 +40,8 @@ _The reasons:_
 
 ## Failed support structure
 
+[![image](https://github.com/user-attachments/assets/8c7a692d-7922-45ad-966d-ebb9aec5a629)](https://www.youtube.com/watch?v=NNWLzobyQ9A)
+
 Sometimes support structures get knocked off or delaminate from the print bed.
 
 _The reason:_
