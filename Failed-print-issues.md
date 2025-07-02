@@ -9,25 +9,25 @@ Apart from the [bed adhesion issues](https://github.com/navaismo/Ender-3V3-SE/wi
 Although rare with this printer, it still may happen. The model seem like it was sliced at some point, above which all the layers seem to be shifted by one or multiple axis.
 
 _The reasons:_
- _- motor currents set incorrectly_
- _- excessive acceleration and/or feedrates_
- _- motors overheat_
- _- loose/over-tightened belts_
+ - _motor currents set incorrectly_
+ - _excessive acceleration and/or feedrates_
+ - _motors overheat_
+ - _loose/over-tightened belts_
 
-Solutions:
- - This firmware has motor currents set as in stock, no need to change anything unless you have compiled your own version of this firmware
- - This firmware default acceleration and feedrates unlocked, but by default these settings are safe to use; if unsure, reset to default factory settings
- - This printer should not overheat it's motors, unless printing in insulated enclosure, in which case it is advised to add heatsinks to motors
- - [Tune your belts tension](https://belt.connect.prusa3d.com/)
+**Solutions:**
+ - **This firmware has motor currents set as in stock, no need to change anything unless you have compiled your own version of this firmware**
+ - **This firmware default acceleration and feedrates unlocked, but by default these settings are safe to use; if unsure, reset to default factory settings**
+ - **This printer should not overheat it's motors, unless printing in insulated enclosure, in which case it is advised to add heatsinks to motors**
+ - **[Tune your belts tension](https://belt.connect.prusa3d.com/)**
 
 ## Failed support structure
 
 Sometimes support structures get knocked off or delaminate from the print bed.
 
 _The reason:_
- _- support structure is too sparse and had little sideways connections_
- _- support structure had too small bed contact area_
- _- bed surface might have been dirty under support structure_
+ - _support structure is too sparse and had little sideways connections_
+ - _support structure had too small bed contact area_
+ - _bed surface might have been dirty under support structure_
 
 **Solution:**
  - **[clean up the bed](https://github.com/navaismo/Ender-3V3-SE/wiki/Bed-adhesion-issues)**
@@ -46,4 +46,3 @@ _The reason: your hotend was not tightened enough and molten filament leaked thr
 **Solution: First, remove the plastic cover from the print head, held by side screws. Use a heat gun to soften the blob of filament and carefully pull the filament away using pliers. You may want to heat up your nozzle so that it comes off of it easier, but keep an eye on it and temperature readings: the wires might have lost their insulation and could be shorting, which is pretty dangerous.**
 
 **Bit by bit, clean up the mess. Replace all the damaged parts. Make sure to properly install and tighten up all the threaded parts of hotend**
-
